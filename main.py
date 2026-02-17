@@ -5,8 +5,7 @@
 
 
 import random
-# импорт расскоментируй в своём проекте, но здесь оставь закомментированным
-# Генератор случайного математического примера
+
 def generate_math_question(a,b):
     random_operators = ["+", "-", "*", "/"]
     random_number_one = random.randint(a, b)
